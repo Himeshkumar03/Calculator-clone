@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="calculator">
+<input type="text" id="mainpart"  readonly placeholder="0">
+
+    <div class="mainbtn">
+
+        <button onclick="clearall()" class="clear">AC</button>
+        <button onclick="deleteall()">DEL</button>    
+        <button onclick="append('%')">%</button>
+        <button onclick="append('/')" class="colorchange">/</button>
+
+        <button onclick="append('7')">7</button>
+        <button onclick="append('8')">8</button>
+        <button onclick="append('9')">9</button>
+        <button onclick="append('*')" class="colorchange">*</button>
+
+        <button onclick="append('4')">4</button>
+        <button onclick="append('5')">5</button>
+        <button onclick="append('6')">6</button>
+        <button onclick="append('-')" class="colorchange">-</button>
+
+        <button onclick="append('1')">1</button>
+        <button onclick="append('2')">2</button>
+        <button onclick="append('3')">3</button>
+        <button onclick="append('+')" class="colorchange">+</button>
+
+        <button onclick="append('0')" class="grid0">0</button>
+        <button onclick="apeend('.')">.</button>
+        <button onclick="solution()" class="colorchange">=</button>
+        
+        
+
+    </div>
+
+</div>
+
+
+</body>
+<script src="./app.js"></script>
+</html>
